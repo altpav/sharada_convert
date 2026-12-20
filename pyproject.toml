@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sharada-convert"
+version = "0.3.0"
+description = "Unicode-18-correct Sharada <-> Devanagari <-> IAST/ISO 15919/ITRANS converter with Kashmiri orthography profiles, readable modes, and casual spelling suggestions"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest", "hypothesis", "aksharamukha"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
